@@ -6,7 +6,9 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
+  const base = process.env.GITHUB_ACTIONS === 'true' ? '/Somzing-/' : '/';
   return {
+    base,
     plugins: [
       react(),
       tailwindcss(),
@@ -20,7 +22,7 @@ export default defineConfig(() => {
           'assets/aistudio/1798371824623_ff0fb2c4.jpg',
         ],
         manifest: {
-          id: '/',
+          id: './',
           name: 'ส้มซิ่ง เบเกอรี่ | SOM XING BAKERY',
           short_name: 'ส้มซิ่ง POS',
           description:
@@ -28,24 +30,24 @@ export default defineConfig(() => {
           theme_color: '#FAF7F2',
           background_color: '#FAF7F2',
           display: 'standalone',
-          start_url: '/',
-          scope: '/',
+          start_url: './',
+          scope: './',
           lang: 'th',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: 'pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: 'pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: 'pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
