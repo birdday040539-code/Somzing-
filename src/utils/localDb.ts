@@ -2604,11 +2604,11 @@ export const localDb = {
         ];
 
         const productsBase = [
-          {id: 'prd_orange_cake', sku: 'SX-001', name: 'เค้กส้มซิ่งหน้านิ่ม', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'หน้านิ่มส้มสด', imageUrl: '/src/assets/images/product_orange_cake_1798371775281.jpg', sellingPrice: 65, stockQty: 18, recipeId: 'rec_orange_cake'},
-          {id: 'prd_croissant', sku: 'SX-002', name: 'ครัวซองต์เนยสดฝรั่งเศส', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'เนยสดแท้', imageUrl: '/src/assets/images/product_butter_croissant_1798371776606.jpg', sellingPrice: 75, stockQty: 14, recipeId: 'rec_croissant'},
-          {id: 'prd_shokupan', sku: 'SX-003', name: 'ขนมปังนมสดฮอกไกโด', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'นมสดฮอกไกโด', imageUrl: '/src/assets/images/product_milk_bread_1798371775932.jpg', sellingPrice: 95, stockQty: 12, recipeId: 'rec_shokupan'},
-          {id: 'prd_brownie', sku: 'SX-004', name: 'บราวนี่ดาร์กช็อกโกแลต', category: 'บราวนี่' as ProductCategory, flavorOrVariant: 'หน้าฟิล์มดาร์กช็อก 70%', imageUrl: '/src/assets/images/product_fudge_brownie_1798371777140.jpg', sellingPrice: 45, stockQty: 20, recipeId: 'rec_brownie'},
-          {id: 'prd_cheesecake', sku: 'SX-005', name: 'ชีสเค้กหน้าไหม้', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'ออริจินัลครีมชีส', imageUrl: '/src/assets/images/product_basque_cheesecake_1798371778610.jpg', sellingPrice: 110, stockQty: 10, recipeId: 'rec_cheesecake'},
+          {id: 'prd_orange_cake', sku: 'SX-001', name: 'เค้กส้มซิ่งหน้านิ่ม', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'หน้านิ่มส้มสด', imageUrl: `${import.meta.env.BASE_URL}src/assets/images/product_orange_cake_1798371775281.jpg`, sellingPrice: 65, stockQty: 18, recipeId: 'rec_orange_cake'},
+          {id: 'prd_croissant', sku: 'SX-002', name: 'ครัวซองต์เนยสดฝรั่งเศส', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'เนยสดแท้', imageUrl: `${import.meta.env.BASE_URL}src/assets/images/product_butter_croissant_1798371776606.jpg`, sellingPrice: 75, stockQty: 14, recipeId: 'rec_croissant'},
+          {id: 'prd_shokupan', sku: 'SX-003', name: 'ขนมปังนมสดฮอกไกโด', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'นมสดฮอกไกโด', imageUrl: `${import.meta.env.BASE_URL}src/assets/images/product_milk_bread_1798371775932.jpg`, sellingPrice: 95, stockQty: 12, recipeId: 'rec_shokupan'},
+          {id: 'prd_brownie', sku: 'SX-004', name: 'บราวนี่ดาร์กช็อกโกแลต', category: 'บราวนี่' as ProductCategory, flavorOrVariant: 'หน้าฟิล์มดาร์กช็อก 70%', imageUrl: `${import.meta.env.BASE_URL}src/assets/images/product_fudge_brownie_1798371777140.jpg`, sellingPrice: 45, stockQty: 20, recipeId: 'rec_brownie'},
+          {id: 'prd_cheesecake', sku: 'SX-005', name: 'ชีสเค้กหน้าไหม้', category: 'เค้ก' as ProductCategory, flavorOrVariant: 'ออริจินัลครีมชีส', imageUrl: `${import.meta.env.BASE_URL}src/assets/images/product_basque_cheesecake_1798371778610.jpg`, sellingPrice: 110, stockQty: 10, recipeId: 'rec_cheesecake'},
         ];
 
         const ingStore = tx.objectStore('ingredients');
