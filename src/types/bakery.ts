@@ -57,7 +57,7 @@ export interface AuthUser {
   createdAt: string;
 }
 
-export const DEFAULT_STORE_LOGO = '/assets/aistudio/1798371824623_ff0fb2c4.jpg';
+export const DEFAULT_STORE_LOGO = `${import.meta.env.BASE_URL}assets/aistudio/1798371824623_ff0fb2c4.jpg`;
 
 export interface StoreSettings {
   storeName: string;
